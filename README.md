@@ -2,10 +2,6 @@
 
 ## Course
 Computer Programming (C++)
-
-## Lab Duration
-Approximately 40 minutes
-
 ---
 
 ## Objective
@@ -172,7 +168,7 @@ These skills will be required for the next labs where we will introduce:
 Students should submit:
 
 ```
-main.cpp
+MainProgram.cpp
 ```
 
 through the course submission system or GitHub Classroom.
